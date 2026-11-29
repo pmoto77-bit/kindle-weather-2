@@ -1,5 +1,5 @@
 {
-  "built": "2026-11-28T12:50",
+  "built": "2026-11-28T19:02",
   "place": "Grand Rapids",
   "utc_offset_seconds": -18000,
   "sources": {
@@ -9,10 +9,10 @@
   },
   "today": {
     "date": "2026-11-28",
-    "hi": 48,
+    "hi": 49,
     "lo": 32,
     "alerts": [],
-    "aqi_max": 46,
+    "aqi_max": 43,
     "wear": [
       "Winter coat, hat, gloves",
       "Long pants, closed shoes"
@@ -24,7 +24,7 @@
     "hi": 46,
     "lo": 36,
     "alerts": [],
-    "aqi_max": 56,
+    "aqi_max": 52,
     "wear": [
       "Warm jacket",
       "Rain jacket or umbrella",

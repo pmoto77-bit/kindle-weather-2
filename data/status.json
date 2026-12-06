@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-06T12:27",
+  "built": "2026-12-06T18:38",
   "place": "Grand Rapids",
   "utc_offset_seconds": -18000,
   "sources": {
@@ -9,11 +9,9 @@
   },
   "today": {
     "date": "2026-12-06",
-    "hi": 52,
+    "hi": 50,
     "lo": 40,
-    "alerts": [
-      "Special Weather Statement"
-    ],
+    "alerts": [],
     "aqi_max": 45,
     "wear": [
       "Warm jacket",
@@ -25,7 +23,7 @@
   "tomorrow": {
     "date": "2026-12-07",
     "hi": 40,
-    "lo": 32,
+    "lo": 34,
     "alerts": [],
     "aqi_max": 34,
     "wear": [

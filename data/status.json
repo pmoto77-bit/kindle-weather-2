@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-24T17:12",
+  "built": "2026-12-24T21:46",
   "place": "Grand Rapids",
   "utc_offset_seconds": -18000,
   "sources": {
@@ -13,7 +13,6 @@
     "lo": 23,
     "alerts": [
       "Winter Storm Warning",
-      "Wind Advisory",
       "Winter Storm Watch"
     ],
     "aqi_max": 29,
@@ -30,8 +29,8 @@
   },
   "tomorrow": {
     "date": "2026-12-25",
-    "hi": 30,
-    "lo": 22,
+    "hi": 31,
+    "lo": 23,
     "alerts": [
       "Winter Storm Warning",
       "Winter Storm Watch"

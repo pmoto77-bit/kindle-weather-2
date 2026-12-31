@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-30T17:30",
+  "built": "2026-12-30T22:06",
   "place": "Grand Rapids",
   "utc_offset_seconds": -18000,
   "sources": {
@@ -9,7 +9,7 @@
   },
   "today": {
     "date": "2026-12-30",
-    "hi": 38,
+    "hi": 39,
     "lo": 23,
     "alerts": [],
     "aqi_max": 63,
@@ -21,8 +21,8 @@
   },
   "tomorrow": {
     "date": "2026-12-31",
-    "hi": 34,
-    "lo": 28,
+    "hi": 42,
+    "lo": 25,
     "alerts": [],
     "aqi_max": 69,
     "wear": [
